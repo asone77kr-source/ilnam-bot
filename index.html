@@ -1,0 +1,161 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ILNAM Bot - Official Project Page</title>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: #f1f5f9;
+    margin: 0;
+    padding: 24px;
+    line-height: 1.8;
+}
+.container {
+    max-width: 850px;
+    margin: auto;
+}
+header {
+    text-align: center;
+    padding: 45px 20px;
+}
+h1 {
+    color: #38bdf8;
+    font-size: 42px;
+    margin-bottom: 5px;
+}
+h2 {
+    color: #38bdf8;
+}
+section {
+    background: #1e293b;
+    padding: 24px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+}
+.status {
+    color: #fbbf24;
+    font-weight: bold;
+}
+.command {
+    background: #0f172a;
+    padding: 15px;
+    border-radius: 8px;
+    margin: 10px 0;
+    overflow-wrap: anywhere;
+}
+footer {
+    color: #94a3b8;
+    text-align: center;
+    font-size: 13px;
+    padding: 20px;
+}
+</style>
+</head>
+<body>
+<div class="container">
+
+<header>
+    <h1>ILNAM BOT</h1>
+    <p>CHZZK &amp; Discord Community Assistant</p>
+    <p class="status">Status: Under Development</p>
+</header>
+
+<section>
+    <h2>About ILNAM Bot</h2>
+    <p>
+        ILNAM Bot is a community and streaming assistant
+        designed for a Korean CHZZK livestream and its
+        associated Discord community.
+    </p>
+    <p>
+        The project aims to provide viewers with the
+        streamer's League of Legends and Teamfight Tactics
+        ranked statistics through chat commands.
+    </p>
+</section>
+
+<section>
+    <h2>Planned Features</h2>
+    <ul>
+        <li>Current rank, division and LP</li>
+        <li>Ranked Solo/Duo wins, losses and win rate</li>
+        <li>TFT top-four rate and first-place rate</li>
+        <li>Current livestream session statistics</li>
+        <li>Session LP gains and losses</li>
+        <li>Automatic updates after completed matches</li>
+        <li>Discord community integration</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Chat Command Examples</h2>
+    <p>Illustrative data only. These features are not yet live.</p>
+
+    <div class="command">
+        <strong>!티어</strong><br>
+        League of Legends | Bronze II 45 LP |
+        Season: 32W 28L (53.3%) |
+        Today: 5W 3L (62.5%) |
+        +42 LP
+    </div>
+
+    <div class="command">
+        <strong>!롤체티어</strong><br>
+        TFT | Gold IV 72 LP |
+        Season Top 4 Rate: 58.3% |
+        Today: 5 Games, 2 First Places,
+        4 Top 4 Finishes (80%) |
+        +85 LP
+    </div>
+</section>
+
+<section>
+    <h2>Riot Games API Usage</h2>
+    <p>Planned API services:</p>
+    <ul>
+        <li>ACCOUNT-V1</li>
+        <li>LEAGUE-V4</li>
+        <li>MATCH-V5</li>
+        <li>TFT-LEAGUE-V1</li>
+        <li>TFT-MATCH-V1</li>
+    </ul>
+    <p>
+        API requests will be handled server-side.
+        API keys will not be exposed publicly.
+        Caching and command cooldowns will be implemented
+        to respect Riot Games API rate limits.
+    </p>
+</section>
+
+<section>
+    <h2>Privacy and Monetization</h2>
+    <p>
+        The planned statistics feature will retrieve
+        the streamer's game statistics and display them
+        to viewers free of charge.
+    </p>
+    <p>
+        The statistics feature will not require viewers
+        to provide their Riot account credentials.
+    </p>
+</section>
+
+<footer>
+    <p>ILNAM Bot &copy; 2026</p>
+    <p>
+        ILNAM Bot is not endorsed by Riot Games and does
+        not reflect the views or opinions of Riot Games
+        or anyone officially involved in producing or
+        managing Riot Games properties.
+        Riot Games and all associated properties are
+        trademarks or registered trademarks of Riot Games, Inc.
+    </p>
+</footer>
+
+</div>
+</body>
+</html>
